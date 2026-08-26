@@ -62,13 +62,19 @@
 ### 🎤 AI Interview Preparation Agent
 - Generates interview questions based on job roles.
 - Evaluates answers and provides feedback.
+### 📚 AI Study Guide Generator
+- An AI-powered web application that helps students convert study material into an organized study guide using Generative AI.
+- The main goal of this project is to reduce the time students spend preparing study materials by automatically generating structured and easy-to-understand study guides.
 
 ---
 
 ## 📜 Certifications
 
-- Cisco Python Essentials 1
-- Google Cloud Generative AI Virtual Internship
+- Artificial Intelligence Fundamentals - IBM Skill Build - Mar 2025
+- Cisco Networking Academy - python Essentials - May 2025
+- Data Analytics Simulation - Deloitte Australia - July 2026
+- Smart Learning with AI — Skillfy - Aug 2026
+
 
 
 ## 📫 Connect with Me
