@@ -25,18 +25,30 @@
 - Python
 
 **AI & GenAI**
+
 - Prompt Engineering
+- LLMs
+- Embeddings
+- Groq API
+- API Integration
 - LangChain
 - RAG
 - FAISS
 - ChromaDB
 - Hugging Face
 
+**Web/Development**
+- Streamlit
+- Rest APIs
+- JSON
+- Google cloud
+
 **Tools**
 - Git
+- Google cloud
 - GitHub
+- Linux
 - VS Code
-- Streamlit
 
 ## 🚀 Projects
 
